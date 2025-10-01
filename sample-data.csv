@@ -1,0 +1,33 @@
+name,age,salary,department,years_experience,performance_score,city
+John Doe,30,50000,Engineering,5,85,New York
+Jane Smith,28,55000,Engineering,4,92,San Francisco
+Bob Johnson,35,60000,Sales,8,78,Chicago
+Alice Williams,32,58000,Marketing,6,88,Boston
+Charlie Brown,29,52000,Engineering,3,90,New York
+Diana Prince,40,75000,Management,12,95,Los Angeles
+Eve Anderson,26,48000,Sales,2,82,Miami
+Frank Miller,33,62000,Engineering,7,87,Seattle
+Grace Lee,31,59000,Marketing,5,91,Austin
+Henry Clark,38,70000,Sales,10,84,Denver
+John Doe,30,50000,Engineering,5,85,New York
+Ivy Taylor,27,51000,Marketing,3,89,Portland
+Jack Wilson,36,68000,Management,9,93,Phoenix
+Kelly Davis,29,54000,Engineering,4,86,Dallas
+Leo Martinez,34,63000,Sales,7,80,Houston
+Mary Garcia,30,56000,Marketing,5,88,Philadelphia
+Nathan White,32,61000,Engineering,6,90,San Diego
+Olivia Harris,28,53000,Sales,3,83,Atlanta
+Peter Thomas,37,69000,Management,11,94,Detroit
+Quinn Robinson,25,47000,Marketing,2,85,Minneapolis
+Rachel King,31,58000,Engineering,5,89,Nashville
+Steve Wright,39,72000,Sales,12,81,Las Vegas
+Tina Lopez,27,52000,Marketing,3,87,Orlando
+Uma Hill,33,64000,Engineering,7,92,Tampa
+Victor Scott,35,66000,Management,9,88,Charlotte
+Wendy Green,28,54000,Sales,4,84,San Antonio
+Xavier Adams,30,57000,Engineering,5,90,Columbus
+Yara Baker,32,60000,Marketing,6,86,Indianapolis
+Zack Nelson,34,65000,Sales,8,82,San Jose
+Anna Mitchell,29,55000,Engineering,4,91,Jacksonville
+
+
